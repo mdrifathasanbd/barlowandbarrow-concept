@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barlow &amp; Barrow — Construction, Development &amp; Project Management | Concept by Rifat</title>
+<meta name="description" content="Concept website for Barlow & Barrow, a London construction, development and project management company. Designed and developed by Rifat.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15130F">
+<meta property="og:title" content="Barlow & Barrow — Concept website by Rifat">
+<meta property="og:description" content="A premium construction website concept: residential, commercial and infrastructure.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%2315130F'/%3E%3Crect x='9' y='15' width='9' height='17' fill='%23C9A76B'/%3E%3Crect x='21.75' y='8.75' width='8.5' height='22.5' fill='none' stroke='%23C9A76B' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+<style>
+:root{
+  --ink:#15130F;--ink-2:#1D1B16;--line-dark:#2E2A23;--line-dark-2:#4A4438;
+  --cream:#EFEBE3;--cream-2:#E4DED3;--line-light:#CFC7B8;
+  --text-dark:#1C1A16;--muted-dark:#4A453C;--muted-light:#B9B2A4;--soft-light:#D8D2C6;--dim:#8F887A;
+  --brass:#C9A76B;--brass-light:#E2C792;--brass-dark:#7A5E2E;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px);--section:clamp(80px,10vw,128px);
+  --glass:rgba(21,19,15,.32);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto}
+.section{padding:var(--section) var(--pad)}
+.light{background:var(--cream);color:var(--text-dark)}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.h2{margin:20px 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.6vw,88px);line-height:.98;letter-spacing:-.015em}
+.h2 em,.h1 em{font-style:italic;color:var(--brass)}
+.light .h2 em{color:var(--brass-dark)}
+.light .tag.label{color:var(--brass-dark)}
+.tag.label{color:var(--brass)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 26px;font-size:15px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.btn-gold{background:var(--brass);color:var(--ink)}.btn-gold:hover{background:var(--brass-light)}
+.btn-ghost{border-color:rgba(239,235,227,.45);color:var(--cream)}.btn-ghost:hover{border-color:var(--cream);background:rgba(239,235,227,.08)}
+.btn-outline-dark{border-color:var(--text-dark);color:var(--text-dark);font-weight:500}.btn-outline-dark:hover{background:var(--text-dark);color:var(--cream)}
+.glass{backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);background:var(--glass);border-top:1px solid rgba(255,255,255,.16)}
+.media{position:relative;overflow:hidden;background:#2A261F}
+.media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.section-head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-bottom:48px}
+
+/* Top bar + header */
+.site-top{position:fixed;top:0;left:0;right:0;z-index:50}
+.credit{background:var(--brass);color:var(--ink);text-align:center;padding:8px 16px;font-size:10px}
+.credit a{border-bottom:1px solid var(--ink)}
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px var(--pad);transition:background .4s,padding .4s,backdrop-filter .4s}
+.scrolled .header{background:rgba(21,19,15,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line-dark)}
+.progress{height:2px;background:var(--brass);transform-origin:0 50%;transform:scaleX(0)}
+.logo{display:flex;align-items:center;gap:14px}
+.logo svg{flex:none}
+.logo-name{display:block;font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.2em;text-transform:uppercase;line-height:1}
+.logo-sub{display:block;margin-top:4px;font-size:9px;letter-spacing:.28em;color:var(--brass)}
+.nav{display:flex;gap:32px;font-size:14px}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.burger{display:none;width:48px;height:48px;background:none;border:1px solid rgba(239,235,227,.3);cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:1.5px;background:var(--cream);position:relative;transition:transform .3s,background .3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{transform:translateY(6px) rotate(45deg)}
+.menu-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:none}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,10,.75) 0%,rgba(15,13,10,.2) 22%,rgba(15,13,10,.35) 55%,rgba(15,13,10,.95) 100%),linear-gradient(90deg,rgba(15,13,10,.8) 0%,rgba(15,13,10,.45) 45%,rgba(15,13,10,0) 75%)}
+.hero-inner{position:relative;z-index:1;padding:150px var(--pad) 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between}
+.hero-copy{flex:1 1 560px;max-width:860px}
+.hero .eyebrow{color:var(--brass-light);margin-bottom:20px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(48px,7.4vw,124px);line-height:.95;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.hero-lead{margin:24px 0 36px;font-size:clamp(16px,1.4vw,19px);max-width:540px;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero-stats{display:flex;flex-wrap:wrap;padding:12px 28px 24px;border:1px solid rgba(255,255,255,.14)}
+.stat{padding:16px 28px 0}
+.stat+.stat{border-left:1px solid rgba(239,235,227,.25)}
+.stat:first-child{padding-left:0}.stat:last-child{padding-right:0}
+.stat-num{font-family:var(--serif);font-size:44px;line-height:1.1}
+.stat .tag{color:var(--soft-light)}
+
+/* Accreditations */
+.accreds{border-bottom:1px solid var(--line-dark);padding:28px var(--pad)}
+.accreds .wrap{display:flex;flex-wrap:wrap;gap:16px 44px;align-items:center;justify-content:space-between}
+.accreds .tag{color:var(--dim)}
+.accreds span:not(.tag){font-family:var(--serif);font-size:20px;color:var(--muted-light);letter-spacing:.04em}
+
+/* About */
+.about .wrap{display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,72px);align-items:center}
+.about .media{flex:1 1 420px;min-height:620px}
+.about-copy{flex:1 1 440px}
+.about-copy .h2{margin-bottom:28px}
+.about-copy p{margin:0 0 20px;font-size:17px;line-height:1.75;color:var(--muted-dark)}
+.about-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line-light);padding-top:28px;margin-top:40px}
+.about-stats .stat-num{font-size:38px}
+.about-stats small{display:block;font-size:13px;color:#5C564B;line-height:1.4}
+
+/* Services */
+.services{padding-top:0}
+.services .section-head p{margin:0;max-width:380px;font-size:16px;line-height:1.7;color:var(--muted-dark)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{position:relative;display:block;height:560px;overflow:hidden;color:var(--cream)}
+.card .media{position:absolute;inset:0}
+.card-body{position:absolute;left:0;right:0;bottom:0;padding:24px 28px 28px}
+.card-body .tag{color:var(--brass-light)}
+.card h3{margin:10px 0;font-family:var(--serif);font-weight:500;font-size:36px;color:#fff;line-height:1.1}
+.card p{margin:0 0 18px;font-size:15px;line-height:1.6}
+.link{font-size:14px;border-bottom:1px solid var(--brass);padding-bottom:4px}
+.card:hover .media>img,.project:hover .media>img,.post:hover .media>img{transform:scale(1.05)}
+
+/* Projects */
+.projects-grid{display:flex;flex-wrap:wrap;gap:20px}
+.feature{flex:2 1 560px;min-height:700px}
+.side{flex:1 1 320px;display:flex;flex-direction:column;gap:20px}
+.side .project{flex:1;min-height:340px}
+.project{position:relative;display:block}
+.project .band{position:absolute;left:0;right:0;bottom:0;padding:18px 22px}
+.project .band .tag{color:var(--brass-light);font-size:10px}
+.project h3{line-height:1.1;margin:6px 0 0;font-family:var(--serif);font-weight:500;font-size:26px;color:#fff}
+.feature .band{padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;justify-content:space-between}
+.feature h3{font-size:clamp(30px,3vw,40px);margin:8px 0 6px}
+.feature p{margin:0;font-size:15px}
+.feature .value{text-align:right}
+.feature .value small{display:block;font-size:13px;margin-top:6px}
+
+/* Process */
+.process{background:var(--ink-2);border-top:1px solid var(--line-dark)}
+.process .h2{margin-bottom:56px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-dark-2);list-style:none;margin:0;padding:0}
+.steps li{padding:32px 28px 0 0;position:relative}
+.steps li::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;background:var(--brass)}
+.steps .tag{color:var(--brass)}
+.steps h3{margin:12px 0 10px;font-family:var(--serif);font-weight:500;font-size:30px}
+.steps p{margin:0;font-size:15px;color:var(--muted-light)}
+
+/* FAQ */
+.faq .wrap{display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,72px);align-items:stretch}
+.faq-intro{flex:1 1 360px;display:flex;flex-direction:column}
+.faq-intro p{margin:24px 0 32px;font-size:16px;line-height:1.7;color:var(--muted-dark)}
+.faq-intro p a{color:var(--brass-dark);border-bottom:1px solid var(--brass-dark)}
+.faq-intro .media{flex:1 1 auto;min-height:320px}
+.faq-list{flex:1.4 1 480px;border-top:1px solid var(--line-light)}
+.faq details{border-bottom:1px solid var(--line-light);padding:24px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;font-family:var(--serif);font-size:clamp(22px,2vw,26px);font-weight:500;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-size:24px;color:var(--brass-dark);transition:transform .3s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:16px 0 0;font-size:16px;line-height:1.7;color:var(--muted-dark);max-width:620px}
+
+/* Journal */
+.journal{padding-top:0}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
+.post{display:flex;flex-direction:column;gap:16px;color:var(--text-dark)}
+.post .media{height:280px}
+.chip{position:absolute;left:16px;top:16px;z-index:1;padding:8px 14px;border-radius:999px;color:#fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(21,19,15,.3);border:1px solid rgba(255,255,255,.2)}
+.post h3{margin:0;font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.15}
+
+/* Contact */
+.contact .wrap{display:flex;flex-wrap:wrap;gap:clamp(40px,6vw,72px)}
+.contact-info{flex:1 1 380px}
+.contact-info .h2{font-size:clamp(42px,4.6vw,72px);line-height:1}
+.contact-info>p{margin:24px 0 48px;font-size:16px;color:var(--muted-light);max-width:440px}
+.details{display:flex;flex-direction:column;gap:26px;border-top:1px solid #3A352C;padding-top:32px}
+.details .tag{color:var(--dim)}
+.details .big{display:block;font-family:var(--serif);font-size:clamp(24px,2.4vw,30px);overflow-wrap:anywhere}
+.details .small{font-size:16px;color:var(--soft-light);margin-top:6px}
+.form{flex:1.2 1 480px;background:var(--ink-2);border:1px solid var(--line-dark);padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-content:start}
+.form h3{grid-column:1/-1;margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:34px}
+.field{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--muted-light)}
+.full{grid-column:1/-1}
+.field input,.field textarea,.field select{background:transparent;border:0;border-bottom:1px solid var(--line-dark-2);color:var(--cream);padding:12px 0;font-size:16px;border-radius:0;outline:none;transition:border-color .3s}
+.field select option{background:var(--ink-2)}
+.field input:focus,.field textarea:focus,.field select:focus{border-bottom-color:var(--brass)}
+.upload{display:flex;align-items:center;gap:12px;border:1px dashed var(--line-dark-2);padding:18px;font-size:14px;color:var(--muted-light);cursor:pointer;position:relative}
+.upload input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.form .btn{grid-column:1/-1;min-height:54px}
+.form-note{grid-column:1/-1;margin:0;font-size:14px;color:var(--brass-light);min-height:1em}
+
+/* Subscribe + footer */
+.subscribe{border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);padding:56px var(--pad)}
+.subscribe .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.subscribe h3{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:32px}
+.subscribe p{margin:0;font-size:15px;color:var(--muted-light)}
+.sub-form{display:flex;flex:0 1 520px;min-width:min(100%,280px);border-bottom:1px solid var(--line-dark-2)}
+.sub-form input{flex:1;min-width:0;background:transparent;border:0;color:var(--cream);padding:14px 0;font-size:16px;outline:none}
+.sub-form button{background:none;border:0;color:var(--brass);font-weight:600;cursor:pointer;min-height:48px;padding-left:16px}
+.footer{padding:64px var(--pad) 40px}
+.footer-top{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;padding-bottom:48px}
+.footer-brand{max-width:380px}
+.footer-brand p{margin:20px 0 0;font-size:14px;line-height:1.7;color:var(--dim)}
+.footer-cols{display:flex;flex-wrap:wrap;gap:56px;font-size:14px;line-height:2.1}
+.footer-cols .tag{color:var(--dim);margin-bottom:8px}
+.footer-cols a,.footer-cols address{display:block;color:var(--soft-light);font-style:normal}
+.footer-cols a:hover{color:var(--brass)}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;border-top:1px solid var(--line-dark);padding-top:24px;font-size:13px;color:var(--dim)}
+.footer-bottom a{color:var(--brass)}
+
+/* Motion */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.zoom>img{transform:scale(1.15)}
+.zoom.in>img{transform:scale(1)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,.zoom>img{opacity:1!important;transform:none!important;transition:none!important}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .nav,.header .btn-gold{display:none}
+  .burger{display:inline-flex}
+  .mobile-menu{display:flex;flex-direction:column;position:fixed;inset:0;z-index:40;background:rgba(21,19,15,.97);padding:140px var(--pad) 40px;gap:4px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  .menu-open .mobile-menu{opacity:1;visibility:visible}
+  .mobile-menu a:not(.btn){font-family:var(--serif);font-size:38px;padding:8px 0;border-bottom:1px solid var(--line-dark)}
+  .mobile-menu .btn{margin-top:28px}
+  .menu-open{overflow:hidden}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
+}
+@media (max-width:720px){
+  .credit{font-size:9px;padding:7px 12px;letter-spacing:.08em}
+  .header{padding-top:14px;padding-bottom:14px}
+  .logo-name{font-size:15px;letter-spacing:.14em}
+  .logo-sub{font-size:8px}
+  .logo svg{width:34px;height:34px}
+  .hero-inner{padding-top:130px;padding-bottom:32px;gap:28px}
+  .btns .btn{flex:1 1 auto}
+  .hero-stats{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 0 16px}
+  .stat,.stat:first-child,.stat:last-child{padding:4px 14px 0}
+  .stat-num{font-size:30px}
+  .credit .long{display:none}
+  .stat .tag{font-size:9px;letter-spacing:.1em}
+  .accreds .wrap{justify-content:flex-start;gap:10px 24px}
+  .accreds .tag{width:100%}
+  .accreds span:not(.tag){font-size:17px}
+  .about .media{min-height:440px;flex-basis:100%}
+  .about-stats{gap:14px}
+  .about-stats .stat-num{font-size:30px}
+  .card{height:480px}
+  .card h3{font-size:30px}
+  .feature{min-height:520px}
+  .feature .value{text-align:left}
+  .side .project{min-height:300px}
+  .steps{grid-template-columns:1fr;border-top:0;row-gap:0}
+  .steps li{border-left:1px solid var(--line-dark-2);padding:0 0 36px 28px}
+  .steps li::before{top:4px;left:-6px}
+  .faq-intro .media{min-height:260px}
+  .post .media{height:240px}
+  .form{grid-template-columns:1fr;padding:28px 22px}
+  .footer-cols{gap:32px}
+}
+</style>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+
+<div class="site-top" id="top">
+  <div class="credit tag">Portfolio concept <span class="long">· Designed &amp; developed</span> by Rifat · <a href="https://mdrifathasanbd.github.io/webportfolio/" target="_blank" rel="noopener">See more work →</a></div>
+  <header class="header">
+    <a href="#main" class="logo" aria-label="Barlow and Barrow home">
+      <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="0.75" y="0.75" width="38.5" height="38.5" stroke="#C9A76B" stroke-width="1.5"/><rect x="9" y="15" width="9" height="17" fill="#C9A76B"/><rect x="21" y="8" width="10" height="24" stroke="#C9A76B" stroke-width="1.5"/><path d="M21 16h10M21 24h10" stroke="#C9A76B" stroke-width="1.5"/></svg>
+      <span><span class="logo-name">Barlow &amp; Barrow</span><span class="logo-sub tag">Construction · London</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-gold">Get a Free Quote</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </header>
+  <div class="progress" aria-hidden="true"></div>
+</div>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-gold">Get a Free Quote</a>
+</nav>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-label="Introduction">
+  <img class="poster" src="assets/img/hero-poster.jpg" alt="" fetchpriority="high">
+  <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true">
+    <source src="assets/video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="tag eyebrow">London &amp; the UK · Development · Project Management · Construction</div>
+      <h1 class="h1">Comprehensive Construction <em>Solutions</em></h1>
+      <p class="hero-lead">Expert building services for residential and commercial projects across London and the UK.</p>
+      <div class="btns">
+        <a href="#contact" class="btn btn-gold">Get a Free Quote</a>
+        <a href="#projects" class="btn btn-ghost">View Projects</a>
+      </div>
+    </div>
+    <div class="hero-stats glass">
+      <div class="stat"><div class="stat-num"><span data-count="15">15</span>+</div><div class="tag">Years building</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="120">120</span>+</div><div class="tag">Projects delivered</div></div>
+      <div class="stat"><div class="stat-num">4.8m</div><div class="tag">Sq ft delivered</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCREDITATIONS -->
+<section class="accreds" aria-label="Accreditations">
+  <div class="wrap">
+    <span class="tag">Accredited &amp; compliant</span>
+    <span>CHAS</span><span>Constructionline Gold</span><span>SafeContractor</span><span>ISO 9001</span><span>ISO 45001</span><span>Considerate Constructors</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section light about" id="about">
+  <div class="wrap">
+    <div class="media zoom"><img src="assets/img/about-engineer.jpg" alt="Site manager reviewing plans on a London construction site" loading="lazy"></div>
+    <div class="about-copy">
+      <div class="tag label reveal">01 — About Barlow &amp; Barrow</div>
+      <h2 class="h2 reveal">Our Construction <em>Expertise</em></h2>
+      <p class="reveal">Barlow &amp; Barrow is a London-based development, project management and construction company. Every project starts with detailed planning and technical knowledge, so homeowners, developers and commercial clients get buildings delivered on schedule and within budget.</p>
+      <p class="reveal">As principal contractor, one accountable team manages design, planning, build and handover, with every site run to CDM 2015.</p>
+      <div class="about-stats">
+        <div><div class="stat-num"><span data-count="98">98</span>%</div><small>On-schedule delivery</small></div>
+        <div><div class="stat-num">0</div><small>RIDDOR-reportable incidents in 2025</small></div>
+        <div><div class="stat-num"><span data-count="60">60</span>+</div><small>CSCS-carded site staff</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section light services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="tag label reveal">02 — Services</div><h2 class="h2 reveal">Built for <em>every</em> scale</h2></div>
+      <p class="reveal">Residential, commercial and infrastructure projects, built for quality and durability.</p>
+    </div>
+    <div class="cards">
+      <a href="#contact" class="card">
+        <div class="media zoom"><img src="assets/img/residential.jpg" alt="Contemporary brick new-build house at dusk" loading="lazy"></div>
+        <div class="card-body glass"><div class="tag">01</div><h3>Residential</h3><p>New-build homes, extensions and housing developments, built to last.</p><span class="link">Learn more →</span></div>
+      </a>
+      <a href="#contact" class="card">
+        <div class="media zoom"><img src="assets/img/commercial.jpg" alt="Glass office tower in Canary Wharf" loading="lazy"></div>
+        <div class="card-body glass"><div class="tag">02</div><h3>Commercial</h3><p>Offices, retail and mixed-use schemes, from fit-out to full build.</p><span class="link">Learn more →</span></div>
+      </a>
+      <a href="#contact" class="card">
+        <div class="media zoom"><img src="assets/img/infrastructure.jpg" alt="New motorway junction and bridge at sunset" loading="lazy"></div>
+        <div class="card-body glass"><div class="tag">03</div><h3>Infrastructure</h3><p>Highways, drainage and civil works for councils and developers.</p><span class="link">Learn more →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="tag label reveal">03 — Selected Projects</div><h2 class="h2 reveal">Work that <em>stands</em> the test of time</h2></div>
+      <a href="#contact" class="btn btn-ghost">Discuss your project</a>
+    </div>
+    <div class="projects-grid">
+      <article class="project feature media zoom">
+        <img src="assets/img/project-battersea.jpg" alt="Thames Wharf Residences on the river in Battersea" loading="lazy">
+        <div class="band glass">
+          <div><span class="tag">Battersea, London · Residential · 2025</span><h3>Thames Wharf Residences</h3><p>24 luxury apartments delivered two weeks ahead of schedule.</p></div>
+          <div class="value"><div class="stat-num">£48m</div><small>project value</small></div>
+        </div>
+      </article>
+      <div class="side">
+        <article class="project media zoom">
+          <img src="assets/img/project-canary-wharf.jpg" alt="Harbour Exchange Offices entrance plaza in Canary Wharf" loading="lazy">
+          <div class="band glass"><span class="tag">Canary Wharf · Commercial · 2024</span><h3>Harbour Exchange Offices</h3></div>
+        </article>
+        <article class="project media zoom">
+          <img src="assets/img/project-manchester.jpg" alt="Northern Quarter Link road and footbridge, Manchester" loading="lazy">
+          <div class="band glass"><span class="tag">Manchester · Infrastructure · 2023</span><h3>Northern Quarter Link</h3></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="tag label reveal">04 — How we work</div>
+    <h2 class="h2 reveal" id="process-title">Clear schedules. <em>Agreed</em> milestones.</h2>
+    <ol class="steps">
+      <li class="reveal"><div class="tag">01</div><h3>Plan</h3><p>Site survey, brief and an itemised cost plan.</p></li>
+      <li class="reveal"><div class="tag">02</div><h3>Design</h3><p>Drawings, planning permission and Building Regs sign-off.</p></li>
+      <li class="reveal"><div class="tag">03</div><h3>Build</h3><p>CSCS-carded crews, CDM-compliant sites, weekly updates.</p></li>
+      <li class="reveal"><div class="tag">04</div><h3>Handover</h3><p>Snagging, completion certificate and a 10-year warranty.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section light faq" id="faq">
+  <div class="wrap">
+    <div class="faq-intro">
+      <div class="tag label reveal">05 — FAQs</div>
+      <h2 class="h2 reveal">Questions, <em>answered</em></h2>
+      <p>Can't find what you need? Email us at <a href="mailto:info@barlowandbarrow.com">info@barlowandbarrow.com</a></p>
+      <div class="media zoom"><img src="assets/img/faq-rebar.jpg" alt="Worker checking steel rebar before a concrete pour" loading="lazy"></div>
+    </div>
+    <div class="faq-list">
+      <details open><summary>What types of construction services are provided?</summary><p>We build residential housing, commercial buildings and large-scale infrastructure, with a focus on quality and durability.</p></details>
+      <details><summary>What safety measures are in place?</summary><p>Safety is our top priority. Every site is run to CDM 2015 and HSE guidance, every worker is trained and CSCS-carded, and compliance is monitored throughout the project.</p></details>
+      <details><summary>How long does a typical project take?</summary><p>It depends on the scope, size and complexity. We agree a schedule and clear milestones with every client before work starts.</p></details>
+      <details><summary>Do you handle planning permission and Building Regulations?</summary><p>Yes. We prepare and submit planning applications, work with your local authority and manage Building Regulations approval through to the completion certificate.</p></details>
+      <details><summary>Which areas do you cover?</summary><p>We work across London and the South East, with a regional team covering Manchester and the North West.</p></details>
+      <details><summary>Are you insured and accredited?</summary><p>Yes. We carry full public liability and employer’s liability insurance, and hold CHAS, Constructionline Gold and ISO 9001 and 45001 accreditation.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section class="section light journal" id="journal">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="tag label reveal">06 — Journal</div><h2 class="h2 reveal">Insights from <em>site</em></h2></div>
+      <a href="#journal" class="btn btn-outline-dark">Read the blog</a>
+    </div>
+    <div class="posts">
+      <a href="#journal" class="post reveal">
+        <div class="media zoom"><img src="assets/img/blog-budget.jpg" alt="Architect's desk with blueprints and a calculator" loading="lazy"><span class="chip tag">Planning · 5 min read</span></div>
+        <h3>Planning permission explained: what to expect</h3>
+      </a>
+      <a href="#journal" class="post reveal">
+        <div class="media zoom"><img src="assets/img/blog-safety.jpg" alt="Site team at a morning safety briefing" loading="lazy"><span class="chip tag">Safety · 4 min read</span></div>
+        <h3>CDM 2015: what it means for your project</h3>
+      </a>
+      <a href="#journal" class="post reveal">
+        <div class="media zoom"><img src="assets/img/blog-maintenance.jpg" alt="Restored London townhouse with a black front door" loading="lazy"><span class="chip tag">Maintenance · 3 min read</span></div>
+        <h3>Five maintenance tips for UK homes</h3>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact-info">
+      <div class="tag label reveal">07 — Contact us</div>
+      <h2 class="h2 reveal">Let's build something that <em>lasts</em></h2>
+      <p>We stay in touch until the job is finished. Request a free quote or ask us anything.</p>
+      <div class="details">
+        <div><div class="tag">Phone</div><a class="big" href="tel:+442079460958">020 7946 0958</a></div>
+        <div><div class="tag">Email</div><a class="big" href="mailto:info@barlowandbarrow.com">info@barlowandbarrow.com</a></div>
+        <div><div class="tag">Office</div><span class="big">[Office address], London EC2</span></div>
+        <div><div class="tag">Hours</div><div class="small">Monday – Friday · 09:00 – 17:00</div></div>
+        <div><div class="tag">Areas covered</div><div class="small">London, the South East and the North West</div></div>
+      </div>
+    </div>
+    <form class="form" id="quote-form" novalidate>
+      <h3>Get a Free Quote</h3>
+      <label class="field">Name<input type="text" name="name" autocomplete="name"></label>
+      <label class="field">Email *<input type="email" name="email" autocomplete="email" required></label>
+      <label class="field">Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="field">Project type
+        <select name="type"><option value="">Select…</option><option>Residential</option><option>Commercial</option><option>Infrastructure</option><option>Other</option></select>
+      </label>
+      <label class="field full">Project postcode<input type="text" name="postcode" autocomplete="postal-code"></label>
+      <label class="field full">Tell us about your project<textarea name="message" rows="3"></textarea></label>
+      <label class="upload full">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A76B" stroke-width="1.6"><path d="M21 12.5l-8.5 8.5a6 6 0 01-8.5-8.5L12.5 4a4 4 0 015.7 5.7L9.7 18.2a2 2 0 01-2.9-2.9L14.5 7.6"/></svg>
+        <span id="file-label">Attach drawings, plans or photos</span>
+        <input type="file" name="files" multiple>
+      </label>
+      <button type="submit" class="btn btn-gold">Send request</button>
+      <p class="form-note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="subscribe" aria-label="Newsletter">
+  <div class="wrap">
+    <div><h3>Subscribe</h3><p>Sign up for updates, deals and maintenance tips.</p></div>
+    <form class="sub-form" id="sub-form">
+      <label for="sub-email" class="sr-only">Email address</label>
+      <input id="sub-email" type="email" placeholder="Your email address" required>
+      <button type="submit">Sign up →</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#main" class="logo" aria-label="Barlow and Barrow home">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="0.75" y="0.75" width="38.5" height="38.5" stroke="#C9A76B" stroke-width="1.5"/><rect x="9" y="15" width="9" height="17" fill="#C9A76B"/><rect x="21" y="8" width="10" height="24" stroke="#C9A76B" stroke-width="1.5"/><path d="M21 16h10M21 24h10" stroke="#C9A76B" stroke-width="1.5"/></svg>
+          <span><span class="logo-name">Barlow &amp; Barrow</span><span class="logo-sub tag">Construction · London</span></span>
+        </a>
+        <p>Development, project management and construction for residential, commercial and infrastructure clients across the UK.</p>
+      </div>
+      <div class="footer-cols">
+        <div><div class="tag">Company</div><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a></div>
+        <div><div class="tag">Resources</div><a href="#faq">FAQ</a><a href="#journal">Journal</a><a href="#main">Privacy Policy</a></div>
+        <div><div class="tag">Visit</div><address>[Office address]<br>London EC2<br><a href="tel:+442079460958">020 7946 0958</a></address></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Barlow and Barrow Ltd. Registered in England &amp; Wales · Company No. [00000000]</span>
+      <span>Concept website designed &amp; developed by <a href="https://www.upwork.com/freelancers/mdrifathasanbd" target="_blank" rel="noopener">Rifat</a> · Top Rated Plus web designer · <a href="https://mdrifathasanbd.github.io/webportfolio/" target="_blank" rel="noopener">Portfolio</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, body=document.body;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Header state + scroll progress
+  var progress=document.querySelector('.progress');
+  function onScroll(){
+    var y=window.scrollY||root.scrollTop;
+    body.classList.toggle('scrolled',y>40);
+    var max=root.scrollHeight-window.innerHeight;
+    progress.style.transform='scaleX('+(max>0?y/max:0)+')';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Mobile menu
+  var burger=document.querySelector('.burger');
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    burger.setAttribute('aria-expanded',open);
+    burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  burger.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'))});
+  document.querySelectorAll('.mobile-menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  // Hero video: hide the poster once it plays, skip on reduced motion / data saver
+  var video=document.querySelector('.hero video');
+  var saveData=navigator.connection&&navigator.connection.saveData;
+  if(reduce||saveData){video.remove()}else{video.addEventListener('playing',function(){document.querySelector('.hero .poster').style.opacity=0})}
+
+  // Count-up numbers
+  function countUp(el){
+    var to=+el.dataset.count, start=null, dur=1600;
+    function step(t){if(!start)start=t;var p=Math.min((t-start)/dur,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);
+  }
+
+  // Reveal, zoom and counters on scroll
+  var items=document.querySelectorAll('.reveal,.zoom,[data-count]');
+  if(reduce||!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('in')});return}
+  document.querySelectorAll('[data-count]').forEach(function(el){el.textContent='0'});
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target;el.classList.add('in');
+      if(el.dataset.count)countUp(el);
+      io.unobserve(el);
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  items.forEach(function(el){io.observe(el)});
+})();
+
+// Demo forms (no backend on GitHub Pages)
+document.getElementById('quote-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var note=this.querySelector('.form-note'), email=this.email;
+  if(!email.value||!email.checkValidity()){note.textContent='Please enter a valid email address.';email.focus();return}
+  note.textContent='Thank you. This is a concept site, so no message was sent.';
+  this.reset();document.getElementById('file-label').textContent='Attach drawings, plans or photos';
+});
+document.querySelector('.upload input').addEventListener('change',function(){
+  document.getElementById('file-label').textContent=this.files.length?this.files.length+' file(s) attached':'Attach drawings, plans or photos';
+});
+document.getElementById('sub-form').addEventListener('submit',function(e){
+  e.preventDefault();var b=this.querySelector('button');b.textContent='Thanks ✓';this.reset();
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
